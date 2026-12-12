@@ -1,0 +1,13 @@
+{
+  "name": "marcus-plugin",
+  "owner": {
+    "name": "Marcus"
+  },
+  "plugins": [
+    {
+      "name": "marcus",
+      "source": "./",
+      "description": "Work on your Marcus store from Claude Code: check it, improve products, change the storefront, fix a failed publish, publish and connect a domain."
+    }
+  ]
+}
