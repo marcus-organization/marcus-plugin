@@ -1,0 +1,8 @@
+{
+  "name": "marcus",
+  "description": "Work on your Marcus store from Claude Code: check it, improve products, change the storefront, fix a failed publish, publish and connect a domain. Each skill asks before it spends credits, changes the store or goes live.",
+  "version": "0.1.0",
+  "mcpServers": {
+    "marcus": { "type": "http", "url": "https://mcp.marcusone.com/mcp" }
+  }
+}
